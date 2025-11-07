@@ -1,0 +1,90 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    transition: background-image 0.5s ease, background-color 0.5s ease;
+    /* Default Background */
+    background-color: #f0f0f0; 
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.clock-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    font-size: 5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.date-box {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.theme-buttons button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    background-color: #6a5acd; /* Default button color */
+    color: white;
+    box-shadow: 0 4px #483d8b;
+}
+
+.theme-buttons button:hover {
+    background-color: #7b68ee;
+}
+
+.theme-buttons button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px #483d8b;
+}
+
+/* --- Theme Classes --- */
+
+/* Morning Theme */
+.morning-theme {
+    background-image: url('https://picsum.photos/seed/morning/1600/900');
+    background-color: #ffcc99; /* Fallback color */
+}
+
+/* Afternoon Theme */
+.afternoon-theme {
+    background-image: url('https://picsum.photos/seed/afternoon/1600/900');
+    background-color: #99c2ff; /* Fallback color */
+}
+
+/* Night Theme */
+.night-theme {
+    background-image: url('https://picsum.photos/seed/night/1600/900');
+    background-color: #1a1a40; /* Fallback color */
+}
+
+.night-theme .clock-box,
+.night-theme .date-box {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #f0f0f0;
+}
